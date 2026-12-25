@@ -7,3 +7,5 @@ Un solo file, `index.html`, senza build. Per pubblicarla: metti questi file in u
 - Carte, immagini e prezzi: [TCGdex](https://tcgdex.dev) (Cardmarket in euro, TCGplayer in dollari)
 - Cambio dollaro/euro: [Frankfurter](https://frankfurter.dev)
 - La collezione resta nel browser del dispositivo; dalle impostazioni si esporta e si importa.
+
+Funzioni: catalogo e filtri, inserimento rapido per numero, prezzo pagato e guadagno, doppioni, lista scambi, grafico del valore.
