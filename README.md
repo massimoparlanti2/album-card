@@ -8,4 +8,4 @@ Un solo file, `index.html`, senza build. Per pubblicarla: metti questi file in u
 - Cambio dollaro/euro: [Frankfurter](https://frankfurter.dev)
 - La collezione resta nel browser del dispositivo; dalle impostazioni si esporta e si importa.
 
-Funzioni: catalogo e filtri, inserimento rapido per numero, bilancio tra prezzo pagato e valore attuale, carte da valutare per la vendita, registro delle vendite, doppioni, lista scambi, grafico del valore.
+Funzioni: catalogo e filtri, ricerca per Pokémon, Pokédex, espansioni preferite, raccoglitore a 9 tasche, obiettivi personali, inserimento rapido per numero, bilancio tra prezzo pagato e valore attuale, carte da valutare per la vendita, registro delle vendite, doppioni, lista scambi, grafico del valore.
